@@ -1,0 +1,9 @@
+
+order_id,hcp_name,territory,drug_code,vials_qty,unit_price,rebate_pct,order_date,status
+ord-2001 , dr. ananya sharma ,south ,drg-01,10,1200.00,10.0,2026-12-01,delivered
+ORD-2002,DR. RAJESH MENON, north, drg-03 ,20,150.00,,03/12/2026,Delivered
+ord-2003 , Dr. Kavitha Nair,west ,DRG-04,8,600.00,5.0,2026-12-05,DELIVERED
+ORD-2001,DR. ANANYA SHARMA,SOUTH,DRG-01,12,1200.00,10.0,2026-12-01,DELIVERED
+ORD-2004,dr. vikram sethi ,North ,,15,950.00,8.0,07/12/2026,delivered
+ord-2005, dr. meera krishnan , WEST,drg-02,10,850.00,,2026-12-10,PENDING
+ORD-2006,Dr. Arjun Verma,south,DRG-01,5,1200.00,0.0,12/12/2026,Delivered
